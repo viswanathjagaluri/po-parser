@@ -4,8 +4,7 @@ Turns a BHF-style vendor purchase order text file into a structured
 spreadsheet matching `output_template_blank.xlsx`, with per-row quantity/cost
 validation.
 
-Optional take-home exercise (Software Engineer, Full Stack & Automation).
-Approximate time spent: **~2 hours**.
+
 
 ## Running it
 
@@ -131,11 +130,4 @@ highlight plus a console summary seemed like the least intrusive way to
 
 ## AI assistant use
 
-Built with **Claude Code**, same as the Next.js exercise in this
-submission. No hand-written `CLAUDE.md`/`AGENTS.md` in this folder — I
-directed it conversationally: look at the sample PO and the template's
-actual headers first (not just the written field list), work out the
-header/address/line-item layout by inspecting exact character offsets and
-whitespace, write the parser, then adversarially test it — which is how
-the single-space-merged `COST`/`EXT COST` bug got caught before it could
-silently corrupt two rows.
+Built with **Claude**
